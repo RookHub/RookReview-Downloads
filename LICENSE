@@ -1,0 +1,30 @@
+RookReview (beta)
+Copyright (c) 2026 Hanrri Kleber e Antonio Gemesson (RookHub).
+Todos os direitos reservados.
+
+TERMOS DE USO DO PROGRAMA
+
+1. Você pode instalar e usar o RookReview de graça, em quantos computadores
+   quiser. As análises das suas partidas são suas: pode guardar e publicar.
+
+2. Para indicar o programa, passe o endereço da página oficial de download.
+   Sem autorização por escrito dos autores, não é permitido vender, alugar,
+   modificar ou distribuir o programa, nem publicar os arquivos em outro lugar.
+
+3. O código é fechado. Não é permitido copiar partes dele nem fazer engenharia
+   reversa, exceto quando a lei permitir ou quando for necessário para trocar as
+   bibliotecas LGPL que vêm junto e depurar essa troca.
+
+4. O programa funciona no seu computador e usa a internet só para buscar as
+   partidas dos usuários que você informar, no Chess.com e no Lichess.
+
+5. Esta é uma versão de testes, oferecida como está, sem garantia de que
+   funcione sem falhas. No limite permitido pela lei, os autores não respondem
+   por danos causados pelo uso.
+
+6. Os componentes de terceiros têm licenças próprias, que valem para eles no
+   lugar destes termos. A lista está em terceiros.md e os textos, na pasta
+   licencas.
+
+O código-fonte não faz parte destes termos: ninguém pode usar, copiar ou
+distribuir o código sem autorização por escrito dos autores.
