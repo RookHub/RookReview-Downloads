@@ -39,16 +39,16 @@ Escreva seu usuário do Chess.com ou do Lichess e clique em **Buscar**. Não pre
 
 ### 2. Analisar
 
-- **Uma partida:** clique nela na lista.
-- **Várias:** clique em **Analisar 3 partidas**, embaixo à esquerda. O número é o de partidas da lista que ainda faltam. Pode levar de alguns segundos a mais de um minuto por partida, conforme o computador. Dá para parar e continuar depois.
+- **Uma partida:** clique nela na lista. **V**, **D** e **E** são vitória, derrota e empate, e a precisão à direita é a sua.
+- **Várias:** clique em **Analisar 3 partidas**, embaixo da lista. O número é o de partidas da lista que ainda faltam. Pode levar de alguns segundos a mais de um minuto por partida, conforme o computador. Dá para parar e continuar depois.
 
-As duas listas acima das partidas escolhem quantas buscar (30, 50, 100 ou 200 de cada site) e de qual ritmo. Para trocar o usuário, clique em **Contas**.
+As duas escolhas acima das partidas dizem quantas buscar (30, 50, 100 ou 200 de cada site) e de qual ritmo. Para trocar o usuário, clique em **Contas**.
 
 ![Lista de partidas com o botão de analisar](imagens/2-partidas.png)
 
 ### 3. Ver os erros de uma partida
 
-Use ← → para passar os lances e **Próximo erro** para pular direto para eles. O texto diz qual era o melhor lance e explica o motivo do erro, quando ele é claro. A seta azul mostra o melhor lance a partir da posição na tela: depois de um erro, é a resposta do adversário.
+Use ← → ou os botões para passar os lances e **Próximo erro** para pular direto para eles. O texto diz qual era o melhor lance e explica o motivo do erro, quando ele é claro. A seta azul mostra o melhor lance a partir da posição na tela: depois de um erro, é a resposta do adversário.
 
 Para testar outra ideia, mexa as peças no tabuleiro; `Esc` volta à partida.
 
@@ -57,6 +57,8 @@ Para testar outra ideia, mexa as peças no tabuleiro; `Esc` volta à partida.
 ### 4. Descobrir o que mais atrapalha
 
 **Resumo do meu jogo** começa pelos problemas que mais aparecem nas partidas que você não venceu. Precisa de 10 partidas analisadas. **Ver partidas** abre cada uma no lance certo, e **Treinar** treina só aquele tipo de erro.
+
+No alto, escolha quantas partidas contar: todas ou só as últimas 20, 50, 100 ou 200. Com um corte, a precisão e o aproveitamento aparecem ao lado dos de todas as partidas, para você ver se melhorou.
 
 ![Resumo com os três problemas mais comuns](imagens/4-resumo.png)
 
@@ -77,7 +79,7 @@ As análises ficam só no seu computador. O programa usa a internet apenas para 
 ## Mais detalhes
 
 **Partidas**
-- **Do tabuleiro de verdade:** abra o arquivo que o RookSync, nosso app de celular ainda em desenvolvimento, criou. Em **Contas**, escreva em **Meus nomes** o nome que você usa nessas partidas. Elas entram no resumo e no treino, e dá para ver só as do tabuleiro ou só as da internet.
+- **Do tabuleiro de verdade:** abra o arquivo que o RookSync, nosso app de celular ainda em desenvolvimento, criou. Em **Contas**, escreva em **Meus nomes, no tabuleiro** o nome que você usa nessas partidas. Elas entram no resumo e no treino, e dá para ver só as do tabuleiro ou só as da internet.
 - **De outro lugar:** cole o PGN, abra ou arraste um arquivo.
 - **Setas:** arrastar com o botão direito desenha uma seta; clicar com ele marca a casa. Repetir apaga uma, e clicar com o esquerdo apaga todas. Trocar de lance também limpa.
 
@@ -90,7 +92,7 @@ As análises ficam só no seu computador. O programa usa a internet apenas para 
 **Treino dos erros**
 - **O que vale como acerto:** qualquer lance que o motor não considere erro. Só a primeira tentativa conta.
 - **Depois da resposta:** ← → ou um clique no lance passam a melhor linha no tabuleiro. A **linha do erro** mostra o que o adversário responderia.
-- **Escolher o que treinar:** as listas no alto filtram por gravidade, fase, cor, abertura, ritmo, problema ou lugar da partida.
+- **Escolher o que treinar:** as listas no alto filtram por gravidade, fase, cor, abertura, ritmo, problema, lugar da partida ou só as partidas mais novas.
 
 **Aberturas**
 - **O que entra:** as partidas analisadas e as da lista "Últimas de". Dá para andar com ← →, na tabela ou jogando no tabuleiro.
@@ -113,6 +115,20 @@ As análises ficam só no seu computador. O programa usa a internet apenas para 
 | E | Próximo erro |
 | F | Girar o tabuleiro |
 | M | Ligar e desligar o som |
+
+## Apoiar
+
+O RookReview é grátis e continua grátis. Se ele ajudou você e quiser apoiar o projeto, pode mandar qualquer valor por Pix. É opcional e não libera nada a mais.
+
+<img src="imagens/apoiar.png" alt="QR code do Pix" width="220">
+
+Pix copia e cola:
+
+```
+00020101021126580014br.gov.bcb.pix01363425dfab-5af4-4463-84a7-292e49c124195204000053039865802BR5919HANRRI K R DA SILVA6008TERESINA62070503***63046773
+```
+
+Antes de confirmar, veja se o nome de quem recebe é **HANRRI K R DA SILVA**.
 
 ## Achou um problema?
 
