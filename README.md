@@ -3,6 +3,8 @@
 Analisa suas partidas de xadrez no computador e ajuda a treinar: mostra os erros, explica o motivo, faz você refazer as posições e treina suas aberturas. Grátis, para **Windows** e **Linux**, sem precisar instalar mais nada.
 
 > **Versão beta.** O programa ainda está em testes e pode ter falhas.
+>
+> O RookReview não é feito, apoiado nem autorizado pelo Chess.com ou pelo Lichess.
 
 ## Baixar e abrir
 
@@ -75,11 +77,12 @@ As análises ficam só no seu computador. O programa usa a internet apenas para 
 ## Mais detalhes
 
 **Partidas**
+- **Do tabuleiro de verdade:** abra o arquivo que o RookSync, nosso app de celular ainda em desenvolvimento, criou. Em **Contas**, escreva em **Meus nomes** o nome que você usa nessas partidas. Elas entram no resumo e no treino, e dá para ver só as do tabuleiro ou só as da internet.
 - **De outro lugar:** cole o PGN, abra ou arraste um arquivo.
 - **Setas:** arrastar com o botão direito desenha uma seta; clicar com ele marca a casa. Repetir apaga uma, e clicar com o esquerdo apaga todas. Trocar de lance também limpa.
 
 **Resumo**
-- **O que entra:** todas as partidas já analisadas dos usuários informados em **Contas**, não só as da lista. A escolha no alto separa rápida, blitz e os outros ritmos.
+- **O que entra:** todas as partidas já analisadas dos usuários e nomes informados em **Contas**, não só as da lista. A escolha no alto separa rápida, blitz e os outros ritmos.
 - **Problemas que ele procura:** vantagens que escapam, respostas que você não viu, erros com pressa, derrotas por tempo e desistências em posição boa. Ele conta o que aconteceu, sem afirmar que foi a causa da derrota.
 - **Aproveitamento:** vitória vale 1 ponto, empate vale meio e derrota vale 0.
 - **Também mostra:** precisão ao longo do tempo, erros por fase e por tempo no relógio, e resultado por cor e abertura.
@@ -87,7 +90,7 @@ As análises ficam só no seu computador. O programa usa a internet apenas para 
 **Treino dos erros**
 - **O que vale como acerto:** qualquer lance que o motor não considere erro. Só a primeira tentativa conta.
 - **Depois da resposta:** ← → ou um clique no lance passam a melhor linha no tabuleiro. A **linha do erro** mostra o que o adversário responderia.
-- **Escolher o que treinar:** as listas no alto filtram por gravidade, fase, cor, abertura, ritmo ou problema.
+- **Escolher o que treinar:** as listas no alto filtram por gravidade, fase, cor, abertura, ritmo, problema ou lugar da partida.
 
 **Aberturas**
 - **O que entra:** as partidas analisadas e as da lista "Últimas de". Dá para andar com ← →, na tabela ou jogando no tabuleiro.
